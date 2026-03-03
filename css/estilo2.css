@@ -1,0 +1,45 @@
+*{
+    padding: 5px;
+    margin: 5px;
+}
+body{
+    background-color: burlywood;
+}
+.padre{
+    background-color: brown;
+    display: flex;
+    flex-direction: row;
+    align-content: center;
+}
+.hijo1{
+    background-color: chartreuse;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+}
+.hijo2{
+    background-color: darkgreen;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+}
+.nieto1{
+    background-color: chocolate;
+    width: 50px;
+    height: 50px;
+}
+.nieto2{
+    background-color: coral;
+    width: 50px;
+    height: 50px;
+}
+.nieto3{
+    background-color: aqua;
+    height: 70px;
+}
+.norma{
+    display: flex;
+    flex-direction: row;
+
+}
